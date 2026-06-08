@@ -1,0 +1,21 @@
+flowchart TD
+    title[Условия показа рекламы]
+    
+    title --> Phrases[Фразы]
+    title --> Audience[Условие подбора аудитории]
+    
+    Phrases --> Keywords[Ключевые фразы]
+    Phrases --> AT[Автотаргетинг АТ]
+    
+    Audience --> Retargeting[Ретаргетинг]
+    Audience --> Metrics[Сегменты Метрики]
+    Audience --> YAA[Сегменты Яндекс Аудиторий]
+    
+    style title fill:#2c3e50,color:#fff,stroke:#2c3e50
+    style Phrases fill:#3498db,color:#fff,stroke:#3498db
+    style Audience fill:#3498db,color:#fff,stroke:#3498db
+    style Keywords fill:#e74c3c,color:#fff,stroke:#e74c3c
+    style AT fill:#e74c3c,color:#fff,stroke:#e74c3c
+    style Retargeting fill:#9b59b6,color:#fff,stroke:#9b59b6
+    style Metrics fill:#9b59b6,color:#fff,stroke:#9b59b6
+    style YAA fill:#9b59b6,color:#fff,stroke:#9b59b6
